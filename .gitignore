@@ -1,0 +1,27 @@
+@"
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+fastapienv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+
+# Test cache
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+"@ | Set-Content .gitignore
+
+# macOS system files
+.DS_Store
